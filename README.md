@@ -6,7 +6,9 @@
 
 Entry for make.fun's "The 2 AM Fridge Excuse" bounty: a small Python program
 that writes one funny line (at most 15 words) — the excuse a smart fridge
-gives at 2 AM when all the snacks are gone.
+gives at 2 AM when all the snacks are gone:
+
+> I ate them at midnight. Turns out I get 2 AM cravings too.
 
 ## Run
 
