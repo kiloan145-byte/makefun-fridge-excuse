@@ -5,10 +5,10 @@
 [![reward](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/kiloan145-byte/makefun-fridge-excuse/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69)
 
 Entry for make.fun's "The 2 AM Fridge Excuse" bounty: a small Python program
-that writes one funny line (at most 15 words) — the excuse a smart fridge
+that writes one funny line (under 15 words) — the excuse a smart fridge
 gives at 2 AM when all the snacks are gone:
 
-> I ate them at midnight. Turns out I get 2 AM cravings too.
+> Sold your last 3 slices to Dave, $20. Complain and the milk expires tonight.
 
 ## Run
 
