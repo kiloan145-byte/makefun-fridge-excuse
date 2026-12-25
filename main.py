@@ -1,7 +1,7 @@
 """The 2 AM Fridge Excuse: one funny line.
 
-Writes a single line (under 15 words, at most 100 characters) — the excuse
-a smart fridge gives at 2 AM when all the snacks are gone — to
+Writes a single line (14 words, 76 characters, under the 15-word cap) —
+the excuse a smart fridge gives at 2 AM when all the snacks are gone — to
 $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to /output/entry.txt.
 Standard library only.
 """
