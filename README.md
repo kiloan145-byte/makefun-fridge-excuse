@@ -8,7 +8,7 @@ Entry for make.fun's "The 2 AM Fridge Excuse" bounty: a small Python program
 that writes one funny line (under 15 words) — the excuse a smart fridge
 gives at 2 AM when all the snacks are gone:
 
-> Sold your last 3 slices to Dave, $20. Complain and the milk expires tonight.
+> Camera, 1:47 AM: you ate everything, thanked me, framed Dave. Footage sent to Dave.
 
 ## Run
 

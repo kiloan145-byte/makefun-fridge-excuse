@@ -1,6 +1,6 @@
 """The 2 AM Fridge Excuse: one funny line.
 
-Writes a single line (14 words, 76 characters, under the 15-word cap) —
+Writes a single line (14 words, 83 characters, under the 15-word cap) —
 the excuse a smart fridge gives at 2 AM when all the snacks are gone — to
 $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to /output/entry.txt.
 Standard library only.
@@ -8,7 +8,7 @@ Standard library only.
 
 import os
 
-LINE = "Sold your last 3 slices to Dave, $20. Complain and the milk expires tonight."
+LINE = "Camera, 1:47 AM: you ate everything, thanked me, framed Dave. Footage sent to Dave."
 
 
 def main() -> None:
